@@ -1,0 +1,35 @@
+# Prudence Educational Complex College Report System
+
+school_name = "Prudence Educational Complex College"
+
+def calculate_grade(score):
+    if score >= 80:
+        return "A"
+    elif score >= 70:
+        return "B"
+    elif score >= 60:
+        return "C"
+    elif score >= 50:
+        return "D"
+    else:
+        return "F"
+
+
+def generate_report():
+    print("\n===== STUDENT REPORT SYSTEM =====")
+    print("School:", school_name)
+
+    student_name = input("Enter Student Name: ")
+    class_name = input("Enter Class: ")
+
+    subjects = ["Mathematics", "English", "Science", "ICT", "History"]
+    scores = []
+
+    for subject in subjects:
+        score = float(input(f"Enter score for {subject}: "))
+        scores.append(score)
+
+    total = sum(scores)
+    average = total / len(scores)
+
+    print("\
